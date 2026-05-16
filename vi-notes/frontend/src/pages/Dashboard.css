@@ -1,0 +1,158 @@
+/*Dashboard.css*/
+
+.dash-page {
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+.dash-card {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  width: 100%;
+  max-width: 560px;
+  overflow: hidden;
+}
+
+/* Top bar with brand + logout */
+.dash-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 28px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.dash-brand {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a73e8;
+}
+
+.btn-logout {
+  padding: 8px 18px;
+  background-color: #fff0f0;
+  color: #c0392b;
+  border: 1px solid #f5c6cb;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-logout:hover {
+  background-color: #ffe0e0;
+}
+
+/* Avatar + name */
+.dash-profile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 28px 20px;
+}
+
+.avatar {
+  width: 52px;
+  height: 52px;
+  background-color: #1a73e8;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.dash-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.dash-email {
+  font-size: 13px;
+  color: #888;
+  margin-top: 2px;
+}
+
+/* Green "logged in" status */
+.dash-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f0fff4;
+  border-top: 1px solid #c3e6cb;
+  border-bottom: 1px solid #c3e6cb;
+  padding: 12px 28px;
+  font-size: 13px;
+  color: #1e7e34;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  background-color: #28a745;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Info section */
+.dash-info {
+  padding: 24px 28px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.dash-info h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.dash-info p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* Action buttons */
+.dash-actions {
+  display: flex;
+  gap: 12px;
+  padding: 20px 28px;
+  flex-wrap: wrap;
+}
+
+.btn-action {
+  padding: 10px 20px;
+  background-color: #1a73e8;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-action:hover {
+  background-color: #1558b0;
+}
+
+.btn-action.outline {
+  background-color: #ffffff;
+  color: #1a73e8;
+  border: 1.5px solid #1a73e8;
+}
+
+.btn-action.outline:hover {
+  background-color: #e8f0fe;
+}

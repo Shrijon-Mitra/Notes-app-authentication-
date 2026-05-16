@@ -1,0 +1,25 @@
+/* Global reset and base styles */
+* {
+  margin: 0;
+  padding: 0; /*Every browser adds its own margin/padding - this resets everything to clean start*/
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+a {
+  text-decoration: none; /*removes undrline from links*/
+  color: #1a73e8;
+}
+
+a:hover { /*When user hovers - underline appears.*/
+  text-decoration: underline;
+}
+
+button {
+  cursor: pointer; /*When mouse goes over button - cursor becomes hand*/
+}

@@ -1,0 +1,143 @@
+/*AuthPage.css  —  Styles for Login and Register pages
+   Both pages import this same file*/
+
+/* Full page background */
+.auth-page {
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* White card in the center */
+.auth-card {
+  background-color: #ffffff;
+  padding: 40px 36px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 420px;
+}
+
+/* Logo area at the top */
+.auth-logo {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.logo-text {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a73e8;
+  letter-spacing: -0.5px;
+}
+
+.logo-sub {
+  font-size: 13px;
+  color: #888;
+  margin-top: 4px;
+}
+
+/* Page heading like "Create an account" */
+.auth-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Each label + input pair */
+.field {
+  margin-bottom: 16px;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.field input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333;
+  background-color: #fafafa;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.field input:focus {
+  border-color: #1a73e8;
+  background-color: #fff;
+}
+
+/* The main submit button */
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background-color: #1a73e8;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 8px;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #1558b0;
+}
+
+/* Greyed out while loading */
+.btn-primary:disabled {
+  background-color: #a0bcec;
+  cursor: not-allowed;
+}
+
+/* Error message — red */
+.msg {
+  padding: 11px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.msg.error {
+  background-color: #fff0f0;
+  color: #c0392b;
+  border: 1px solid #f5c6cb;
+}
+
+/* Success message — green */
+.msg.success {
+  background-color: #f0fff4;
+  color: #1e7e34;
+  border: 1px solid #c3e6cb;
+}
+
+/* "Already have an account? Login here" */
+.auth-switch {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #666;
+}
+
+.auth-switch a {
+  color: #1a73e8;
+  font-weight: 500;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
